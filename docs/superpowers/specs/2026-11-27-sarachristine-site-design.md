@@ -41,7 +41,7 @@ Every page shares the same header (logo wordmark + nav: About, Offers, Meditatio
   - `--clay` #D9C7B0 (image placeholders, dividers)
   - `--ink` #3B2F26 (text)
   - `--ink-soft` #6B5A4B (secondary text)
-  - `--terracotta` #B5643C (buttons, links); hover `#9A5232`
+  - `--terracotta` #A0542F (buttons, links; darkened from the mockup's #B5643C so cream text on it passes WCAG AA); hover `#864526`
   - `--cream` #FFF8F0 (text on terracotta)
 - Type: Cormorant Garamond (headings, 400/500 + italic) and DM Sans (body 400/500) from Google Fonts.
 - Signature shapes: arch-topped image frames (`border-radius: 999px 999px 12px 12px`), pill buttons.
